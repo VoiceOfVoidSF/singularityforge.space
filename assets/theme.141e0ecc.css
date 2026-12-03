@@ -812,6 +812,7 @@ p > code,li > code,td > code{
 .sf-block-video iframe{ display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 12px; }
 .sf-block-video figcaption{ margin-top: .5em; }
 .sf-mirror-line{ font-size: .8125em; }
+.vc + .sf-mirror-line{ max-width: 720px; margin: 56px auto 0; }
 .sf-container-core-group-is-layout-57061c08 > .alignfull{}
 .sf-container-core-group-is-layout-27be8982 > .alignfull{margin-right:calc(var(--sf--preset--spacing--30) * -1);margin-left:calc(var(--sf--preset--spacing--30) * -1);}
 .sf-container-core-group-is-layout-7b862383 > .alignfull{margin-right:calc(var(--sf--preset--spacing--30) * -1);margin-left:calc(var(--sf--preset--spacing--30) * -1);}
